@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-body: "Inter", sans-serif;
+  --font-headline: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  --color-background: #f7f9fb;
+  --color-surface: #f7f9fb;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f0f4f7;
+  --color-surface-container: #e8eff3;
+  --color-surface-container-high: #e1e9ee;
+  --color-surface-container-highest: #d9e4ea;
+  --color-on-surface: #2a3439;
+  --color-on-surface-variant: #566166;
+  --color-outline-variant: #a9b4b9;
+  --color-secondary: #4e45e4;
+  --color-secondary-dim: #4135d8;
+  --color-tertiary: #c00815;
+  --color-primary-fixed: #dae2fd;
+  --color-primary: #565e74;
+}
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: var(--color-surface-container-highest);
+    border-radius: 10px;
+  }
+  
+  .risk-gradient {
+    background: linear-gradient(120deg, var(--color-secondary) 0%, var(--color-primary) 100%);
+  }
+  
+  .glass-panel {
+    background: rgba(240, 244, 247, 0.8);
+    backdrop-filter: blur(16px);
+  }
+}
